@@ -1,5 +1,7 @@
 # BatEncrypt
 
+<img width="1087" height="533" alt="image" src="https://github.com/user-attachments/assets/bbc8f7ea-bf3e-4b8c-af13-b12b947384af" />
+
 A single, zero-dependency Windows `.bat` file for encrypting any file or folder (`AES-256`), securely wiping files, and managing BitLocker `.vhdx` vaults. Built with embedded PowerShell and native Windows tools only—no installers, no external packages, no Hyper-V needed.
 
 > **Heads up:** this is 100% vibecoded lol. i just wanted one portable `.bat` file to lock up files with a keyword without installing a bunch of extra software, and it spiraled from a simple `.txt` encryptor into this. Everything is plain text and un-obfuscated, so feel free to read `BatEncrypt.bat` yourself before trusting it with anything super important.
